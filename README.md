@@ -24,7 +24,6 @@ Dataset: Clustering Results of ALEES-DBSCAN and Seven Baseline Models on 40 Synt
 
 DOI: 10.5281/zenodo.24623843
 
-The dataset contains the clustering evaluation results obtained from 40 synthetic and 15 real-world datasets, comparing ALEES-DBSCAN with seven baseline models.
 
 # Citation
 
