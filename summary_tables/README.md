@@ -2,7 +2,7 @@
 
 This section presents the overall clustering performance of ALEES-DBSCAN compared with seven baseline clustering algorithms in oracle experiment.
 
-The results are reported separately for synthetic and real-world datasets using five evaluation criteria: Adjusted Rand Index (ARI), Normalized Mutual Information (NMI), Adjusted Mutual Information (AMI), False Noise Rate (FNR), and execution time.
+The results are reported separately for 40 synthetic and 15 real-world datasets using five evaluation criteria: Adjusted Rand Index (ARI), Normalized Mutual Information (NMI), Adjusted Mutual Information (AMI), False Noise Rate (FNR), and execution time.
 
 ## 1. Synthetic Datasets
 
