@@ -2,7 +2,7 @@
 
 # ALEES-DBSCAN: Results on Synthetic Datasets
 
-This repository presents the clustering visualizations obtained from the experimental evaluation of ALEES-DBSCAN on synthetic datasets.
+This repository presents the clustering visualizations obtained from the experimental evaluation of ALEES-DBSCAN against 7 benchmark clustering algorithms on synthetic datasets.
 
 The following figures show the clustering results for the evaluated synthetic datasets. All images can be viewed directly on GitHub without downloading them.
 
@@ -92,4 +92,4 @@ The following figures show the clustering results for the evaluated synthetic da
 
 ---
 
-**Note:** The images above display the experimental clustering visualizations for the synthetic datasets evaluated using ALEES-DBSCAN and the comparison algorithms.
+**Note:** The images above display the experimental clustering visualizations for the synthetic datasets evaluated using ALEES-DBSCAN and the comparison algorithms.For further information about the ALEES-DBSCAN algorithm and its experimental evaluation, please refer to the main project repository and the accompanying research paper.
