@@ -19,3 +19,19 @@ Mean evaluation scores across the 15 real-world datasets.
 ---
 
 **Note:** Bold values indicate the best results in each column. Higher values are better for ARI, NMI, and AMI, whereas lower values are better for FNR and execution time. FNR is undefined for K-Means and DPC, which do not explicitly detect noise.
+
+## 3. Statistical Analysis on Synthetic Datasets
+
+Mean evaluation scores across the 15 real-world datasets.
+
+![Mean clustering performance on real-world datasets](statistical_analysis_synthetic_datasets.png)
+
+---
+
+
+## 4. Statistical Analysis on Real-World Datasets
+
+Mean evaluation scores across the 15 real-world datasets.
+
+![Mean clustering performance on real-world datasets](statistical_analysis_real_datasets.png)
+
