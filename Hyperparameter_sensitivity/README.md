@@ -46,6 +46,5 @@ These findings motivate further investigation into the robustness of ALEES-DBSCA
 
 The full report is available below:
 
-[View Hyperparameter Sensitivity Report (PDF)](reports/Hyperparameter_Sensitivity_Report.pdf)
+[View Hyperparameter Sensitivity Report (PDF)](./Hyperparameter_Sensitivity_Report.pdf)
 
-<iframe src="reports/Hyperparameter_Sensitivity_Report.pdf" width="100%" height="600px"></iframe>
