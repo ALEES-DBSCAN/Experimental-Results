@@ -41,3 +41,11 @@ These findings motivate further investigation into the robustness of ALEES-DBSCA
 ---
 
 **Scope:** This report focuses on ARI, AMI, and NMI. It does not analyse FNR or execution time as functions of the hyperparameters.
+
+## Hyperparameter Sensitivity Report
+
+The full report is available below:
+
+[View Hyperparameter Sensitivity Report (PDF)](reports/Hyperparameter_Sensitivity_Report.pdf)
+
+<iframe src="reports/Hyperparameter_Sensitivity_Report.pdf" width="100%" height="600px"></iframe>
