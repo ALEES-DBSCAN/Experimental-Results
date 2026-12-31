@@ -1,4 +1,4 @@
-<img width="908" height="222" alt="table6_average_ranks_synthetic_datasets" src="https://github.com/user-attachments/assets/12910eb1-b1fa-4643-989f-ca6e4b5d9bf6" /># ALEES-DBSCAN: Summary of Experimental Results
+![Average ranks on synthetic datasets](table6_average_ranks_synthetic_datasets.png)
 
 This section presents the comparison of ALEES-DBSCAN with other methods and the overall clustering performance of ALEES-DBSCAN compared with seven baseline clustering algorithms in oracle experiment.
 
